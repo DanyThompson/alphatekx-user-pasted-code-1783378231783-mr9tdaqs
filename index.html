@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AlphaTekx</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:#111827;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:700px;
+    font-size:20px;
+    color:#cbd5e1;
+}
+
+.btn{
+    margin-top:30px;
+    padding:15px 35px;
+    background:#38bdf8;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#0284c7;
+    transform:scale(1.05);
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    padding:80px 10%;
+}
+
+.card{
+    background:#1e293b;
+    padding:30px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h2{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#111827;
+    color:#94a3b8;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<div class="logo">AlphaTekx</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Features</a>
+<a href="#">Pricing</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Deploy Your Apps in Seconds</h1>
+
+<p>
+The simplest AI-powered deployment platform for developers.
+Connect your GitHub repository, deploy instantly, and manage your applications effortlessly.
+</p>
+
+<button class="btn" onclick="start()">Get Started</button>
+
+</section>
+
+<section class="features">
+
+<div class="card">
+<h2>⚡ Fast Deployment</h2>
+<p>Deploy your application in seconds with one click.</p>
+</div>
+
+<div class="card">
+<h2>🤖 AI Assistant</h2>
+<p>AI helps you debug deployment errors automatically.</p>
+</div>
+
+<div class="card">
+<h2>🔒 Secure</h2>
+<p>Your API keys and deployments remain protected with enterprise security.</p>
+</div>
+
+<div class="card">
+<h2>📈 Scale</h2>
+<p>Grow from one project to thousands without changing your workflow.</p>
+</div>
+
+</section>
+
+<footer>
+© 2026 AlphaTekx. All Rights Reserved.
+</footer>
+
+<script>
+function start(){
+    alert("Welcome to AlphaTekx!");
+}
+</script>
+
+</body>
+</html>
